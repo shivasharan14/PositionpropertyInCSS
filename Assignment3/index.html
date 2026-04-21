@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment3</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(90deg,
+          #f3d38a 0%,
+          /* light warm yellow */
+          #f1c1a6 40%,
+          /* peach */
+          #e8b89c 70%,
+          /* soft skin tone */
+          #e6b0a2 100%
+          /* dusty pink */
+        );
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+
+
+    .main {
+      background-color: white;
+      width: 80%;
+      height: auto;
+      border-radius: 10px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .navbar {
+      height: 100px;
+      width: 100%;
+      position: fixed;
+
+    }
+
+
+    .logo {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+    }
+
+    .menu {
+      position: absolute;
+      right: 300px;
+      top: 10px;
+    }
+
+    .content {
+      margin-left: 50px;
+      padding: 30px;
+      
+    }
+
+    .content button {
+      background-color: orange;
+      height: 40px;
+      border: none;
+      border-radius: 10px 0;
+      transition: 0.3s ease;
+    }
+
+    .content div {
+      background-color: white;
+      border: 3px solid orange;
+      height: 40px;
+      width: 101px;
+      border-radius: 10px 0;
+
+    }
+
+    .content h1 {
+      font-family: 'Permanent Marker', cursive;
+      font-size: 30px;
+
+    }
+
+    .content button:hover {
+
+      transform: translateY(-10px);
+    }
+
+    .right img {
+  position: absolute;
+  right: 40px;
+  bottom: 20px;
+  height: 200px;
+  filter: drop-shadow(10px 10px 20px gray);
+}
+    
+  </style>
+</head>
+
+<body>
+  <div class="main">
+    <div class="navbar">
+      <div class="logo"><i class="fa-solid fa-xmark"></i></div>
+      <div class="menu"><i class="fa-solid fa-bars"></i></div>
+    </div>
+
+    <div class="content">
+      <h1>IT'S TIME TO STAND <br>OUT FROM THE <br>CROWED.</h1>
+      <button>New Collection</button>
+    </div>
+
+    <div class="right">
+      <img  src="./OIP (1).jpg" alt="" class="kg-img">
+    </div>
+
+  </div>
+</body>
+
+</html>

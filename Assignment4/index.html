@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment04</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body {
+      position: relative;
+      height: 100vh;
+      background-color: #f2f6f9;
+    }
+
+    .left {
+      width: 45%;
+
+    }
+
+    .main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 100vh;
+      padding: 0 80px;
+    }
+
+    /* .box {
+      height: 200px;
+      width: 200px;
+      background-color: rgb(74, 74, 141);
+      margin: 20px;
+       clip-path: polygon(
+    5% 0%,
+    100% 0%,
+    95% 100%,
+    0% 100%
+    
+  );
+  
+    } */
+
+
+    .box {
+  height: 250px;
+  width: 350px;
+  background-color: rgb(74, 74, 141);
+  border-radius: 25px;
+  transform: rotate(-8deg);   /* rotate background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+    .right button {
+      padding: 10px;
+      margin: 10px;
+      width: 100px;
+      margin-top: 50px;
+    }
+
+    .blue {
+      color: rgb(93, 118, 220);
+    }
+
+    .left button {
+      background-color: rgb(93, 118, 220);
+      padding: 10px;
+      margin: 10px;
+      border-radius: 20px;
+      border: none;
+    }
+
+    .right button {
+      background-color: rgb(93, 118, 220);
+      border: none;
+      color: white;
+      border-radius: 3px;
+      height: 100px;
+      width:100px;
+
+    }
+    .box img{
+      height: 100px;
+      width: 100px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="main">
+    <div class="left">
+      <h1> <span class="blue">Discover </span><br> The World</h1>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Labore corrupti, a provident cumque quis mollitia
+        officia, assumenda nulla quo voluptatibus officiis? Tempore quae dicta adipisci, pariatur nihil voluptatibus
+        nulla maiores!</p>
+      <div>
+        <button>Explore More</button>
+        <button style="background-color: white;">Watch Demo</button>
+      </div>
+
+
+
+    </div>
+    <div class="right">
+      <div class="box"><img src="./girl.jpg" alt=""></div>
+      <button>64+ <br> -> Conuntries</button><button>24M+ <br> Per Year User</button><button>03k+ <br><br>
+        Experience</button>
+    </div>
+  </div>
+</body>
+
+</html>
